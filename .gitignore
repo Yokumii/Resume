@@ -1,8 +1,5 @@
 # 排除个人隐私信息
-self_main.tex
-
-# 排除图片文件
-images/self_avater.jpg
+*self*
 
 # 排除编译生成的文件
 *.aux
